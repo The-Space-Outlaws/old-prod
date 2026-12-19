@@ -49,6 +49,14 @@ Wanna play [Classdigy](https://prodigy.entraptadoeztech.nya.je/oldprodigy/1-30-0
 - Uses **jsdelivr** to deliver assets/content
 - Doesn’t touch Prodigy’s servers
 - A fun way to play old prodigy even in restricted environments!
+#### Inspirations for this project
+<img width="1170" height="1310" alt="IMG_2164" src="https://github.com/user-attachments/assets/6a63f90a-2812-4cfe-8eb4-2e68bd5355d1" />
+Entrapta started this project because she wanted to revive the older versions of Prodigy but there was an issue. Some schools are now blocking access to Prodigy’s game, so she just decided to reconstruct the game in a way that is harder to restrict!
+
+#### The Screenshot
+The screenshot contains a project(an extension) an K-12 Tech Admin, which the extension is designed to detect & restrict things like games. 
+
+The second reason why I created this project is to *retaliate* against projects like this…
 
 ## ❗️Mini Disclaimer❗️
 We do **not** own the assets but we are making fan versions of old prodigy!
