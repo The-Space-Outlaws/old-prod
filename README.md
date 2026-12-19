@@ -58,5 +58,8 @@ The screenshot contains a project(an extension) an K-12 Tech Admin, which the ex
 
 The second reason why I created this project is to *retaliate* against projects like this…
 
+<img width="1200" height="1381" alt="IMG_2168" src="https://github.com/user-attachments/assets/f04e8003-695e-42a5-9ff4-5c58b77878fa" />
+
+
 ## ❗️Mini Disclaimer❗️
 We do **not** own the assets but we are making fan versions of old prodigy!
